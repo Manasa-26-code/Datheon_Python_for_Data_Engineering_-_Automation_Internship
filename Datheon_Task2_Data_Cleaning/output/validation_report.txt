@@ -1,0 +1,11 @@
+
+DATA CLEANING VALIDATION REPORT
+-------------------------------
+Clean records: 6
+Rejected records: 4
+Duplicate IDs removed: 1
+
+Required columns: PASS
+Salary validation: PASS
+Email validation: PASS
+Date validation: PASS

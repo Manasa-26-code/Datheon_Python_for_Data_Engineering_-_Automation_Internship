@@ -1,0 +1,12 @@
+employee_id,name,email,department,salary,join_date
+101,Asha Rao,asha@example.com,Engineering,"₹75,000",2023-01-15
+102,Rahul Sharma,rahul@example.com,HR,"$65,000",15/02/2023
+103,Meera Nair,meera@example.com,Finance,"INR 80,000",2023/03/10
+104,Arjun Kumar,arjun@example.com,Engineering,"Rs. 70,000",04-20-2023
+105,Priya Das,priya@example.com,Marketing,"₹55,000",2023-05-25
+106,,missing@example.com,HR,"₹60,000",2023-06-01
+107,Kiran Patel,kiranexample.com,Finance,"₹50,000",2023-07-12
+108,Neha Singh,neha@example.com,,"₹72,000",2023-08-18
+109,Vikram Joshi,vikram@example.com,IT,"-5000",2023-09-05
+110,Sana Ali,sana@example.com,IT,"₹68,000",not-a-date
+101,Asha Rao,asha@example.com,Engineering,"₹78,000",2023-01-15

@@ -1,0 +1,52 @@
+2026-11-14 20:01:36,145 - INFO - Started data cleaning
+2026-11-14 20:01:36,244 - INFO - 
+DATA CLEANING VALIDATION REPORT
+-------------------------------
+Clean records: 3
+Rejected records: 7
+Duplicate IDs removed: 0
+
+Required columns: PASS
+Salary validation: PASS
+Email validation: PASS
+Date validation: PASS
+
+2026-11-29 18:28:24,049 - INFO - Started data cleaning
+2026-11-29 18:28:24,208 - INFO - 
+DATA CLEANING VALIDATION REPORT
+-------------------------------
+Clean records: 3
+Rejected records: 7
+Duplicate IDs removed: 0
+
+Required columns: PASS
+Salary validation: PASS
+Email validation: PASS
+Date validation: PASS
+
+2026-11-29 18:32:22,097 - INFO - Started data cleaning
+2026-11-29 18:32:22,275 - INFO - 
+DATA CLEANING VALIDATION REPORT
+-------------------------------
+Clean records: 3
+Rejected records: 7
+Duplicate IDs removed: 1
+
+Required columns: PASS
+Salary validation: PASS
+Email validation: PASS
+Date validation: PASS
+
+2026-11-29 18:35:46,469 - INFO - Started data cleaning
+2026-11-29 18:35:46,637 - INFO - 
+DATA CLEANING VALIDATION REPORT
+-------------------------------
+Clean records: 6
+Rejected records: 4
+Duplicate IDs removed: 1
+
+Required columns: PASS
+Salary validation: PASS
+Email validation: PASS
+Date validation: PASS
+
